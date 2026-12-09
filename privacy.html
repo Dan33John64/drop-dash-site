@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy · Drop Dash</title>
+<meta name="description" content="How the Drop Dash game for iPhone and iPad handles your information, including ads and children's privacy.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2323276A'/%3E%3Crect x='12' y='40' width='40' height='12' rx='3' fill='%232D6F44'/%3E%3Crect x='12' y='40' width='40' height='8' rx='3' fill='%233DAD4A'/%3E%3Crect x='17' y='28' width='36' height='12' rx='3' fill='%23A27F3C'/%3E%3Crect x='17' y='28' width='36' height='8' rx='3' fill='%23FFC83D'/%3E%3Crect x='9' y='16' width='36' height='12' rx='3' fill='%23941C29'/%3E%3Crect x='9' y='16' width='36' height='8' rx='3' fill='%23E8232E'/%3E%3C/svg%3E">
+<!--
+  Drop Dash privacy policy: the page App Store Connect's "Privacy Policy URL" points to. One self-contained file
+  (no scripts, no outside fonts, images or trackers) so it can be hosted anywhere as it is.
+  Keep it true to the app: update it whenever ads, analytics, notifications or anything else that touches data
+  changes, and change "Last updated". Every highlighted [bracket] (class "fill") must be filled in before publishing.
+-->
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #1A1D4A;
+    --soft-ink: #4A4F80;
+    --panel: #23276A;
+    --lip: #A6ABCC;
+    --blue: #3D6BFF;
+    --violet: #9C3DE8;
+    --green: #3DAD4A;
+    --yellow: #FFC83D;
+    --red: #E8232E;
+    --link: #2E55E0;
+    --round: "Arial Rounded MT", "Arial Rounded MT Bold", "Nunito", "Varela Round", "Trebuchet MS", system-ui, sans-serif;
+    --text: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(160deg, var(--blue), var(--violet)) fixed;
+    color: var(--ink);
+    font: 17px/1.6 var(--text);
+    padding: max(24px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right))
+             max(32px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 8px 0 var(--lip);
+    overflow: hidden;
+  }
+  header {
+    background: var(--panel);
+    color: #fff;
+    padding: 26px 28px 24px;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+  }
+  header svg {
+    width: 64px;
+    height: 64px;
+    flex: none;
+    border-radius: 15px;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, .22), 0 4px 0 2px #14174A;
+  }
+  header .game { font: 700 15px/1.2 var(--round); letter-spacing: .08em; text-transform: uppercase; color: var(--yellow); }
+  h1 { font: 700 32px/1.15 var(--round); margin: 2px 0 4px; }
+  header .date { margin: 0; font-size: 15px; color: rgba(255, 255, 255, .75); }
+  article { padding: 8px 28px 30px; }
+  h2 {
+    font: 700 23px/1.25 var(--round);
+    margin: 34px 0 10px;
+    scroll-margin-top: 16px;
+  }
+  h3 { font: 700 18px/1.3 var(--round); margin: 22px 0 6px; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  strong { font-weight: 700; }
+  .summary {
+    margin: 24px 0 6px;
+    padding: 18px 20px 6px;
+    background: #EEF2FF;
+    border: 2px solid #C9D3FF;
+    border-radius: 16px;
+  }
+  .summary h2 { margin-top: 0; }
+  .summary ul { list-style: none; padding: 0; }
+  .summary li { position: relative; padding-left: 30px; margin: 8px 0; }
+  .summary li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .28em;
+    width: 19px;
+    height: 19px;
+    border-radius: 6px;
+    background: var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3.2L15 7' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% no-repeat;
+    box-shadow: 0 2px 0 #2D6F44;
+  }
+  nav { margin: 22px 0 0; font-size: 15px; }
+  nav ol { margin: 6px 0 0; padding-left: 22px; columns: 2 220px; column-gap: 28px; }
+  nav li { margin: 2px 0; break-inside: avoid; }
+  .ages { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 14px 0 18px; }
+  .age {
+    border: 2px solid #E1E4F2;
+    border-radius: 16px;
+    padding: 14px 16px 6px;
+    font-size: 16px;
+    border-top: 8px solid var(--c);
+  }
+  .age h3 { margin: 0 0 6px; }
+  .age ul { padding-left: 18px; }
+  .note {
+    background: #FFF6DC;
+    border-left: 5px solid var(--yellow);
+    border-radius: 0 12px 12px 0;
+    padding: 10px 14px;
+  }
+  .fill {
+    background: #FFE27A;
+    outline: 2px dashed #C99400;
+    border-radius: 4px;
+    padding: 0 4px;
+    font-weight: 700;
+  }
+  address { font-style: normal; background: #F4F5FB; border-radius: 14px; padding: 14px 18px; }
+  address p { margin: 4px 0; }
+  footer { padding: 0 28px 26px; font-size: 14px; color: var(--soft-ink); }
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    header { padding: 22px 20px; gap: 14px; }
+    header svg { width: 52px; height: 52px; border-radius: 12px; }
+    h1 { font-size: 27px; }
+    article { padding: 4px 20px 24px; }
+    footer { padding: 0 20px 22px; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    main { box-shadow: none; max-width: none; }
+    header { background: #fff; color: var(--ink); padding: 0 0 12px; border-bottom: 2px solid var(--ink); }
+    header .date, header .game { color: var(--soft-ink); }
+    article, footer { padding-left: 0; padding-right: 0; }
+    nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" fill="#23276A"/>
+      <g transform="translate(1 -2)">
+        <rect x="12" y="40" width="40" height="12" rx="3" fill="#2D6F44"/>
+        <rect x="12" y="40" width="40" height="8" rx="3" fill="#3DAD4A"/>
+        <rect x="17" y="28" width="36" height="12" rx="3" fill="#A27F3C"/>
+        <rect x="17" y="28" width="36" height="8" rx="3" fill="#FFC83D"/>
+        <rect x="9" y="16" width="36" height="12" rx="3" fill="#941C29"/>
+        <rect x="9" y="16" width="36" height="8" rx="3" fill="#E8232E"/>
+      </g>
+    </svg>
+    <div>
+      <div class="game">Drop Dash</div>
+      <h1>Privacy Policy</h1>
+      <p class="date">Last updated: December 9, 2026</p>
+    </div>
+  </header>
+
+  <article>
+    <section class="summary" aria-labelledby="short">
+      <h2 id="short">The short version</h2>
+      <ul>
+        <li>No accounts, no sign-in and no chat. We don't collect your name, email address, photos, contacts or
+          location, and we don't run any servers.</li>
+        <li>Your scores and progress are saved only on your device.</li>
+        <li>The game shows ads from Google AdMob, and every ad is rated for all ages.</li>
+        <li>Players under 18 never get personalized ads and are never asked for permission to track.</li>
+        <li>Adults choose whether to allow tracking, and can change their mind at any time.</li>
+      </ul>
+    </section>
+
+    <nav aria-label="Contents">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#device">Information that stays on your device</a></li>
+        <li><a href="#age">The age question</a></li>
+        <li><a href="#ads">Ads</a></li>
+        <li><a href="#children">Children's privacy</a></li>
+        <li><a href="#notifications">Notifications</a></li>
+        <li><a href="#apple">Information from Apple</a></li>
+        <li><a href="#retention">How long information is kept</a></li>
+        <li><a href="#rights">Your rights and choices</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="who">1. Who we are</h2>
+    <p>Drop Dash is a stacking game for iPhone and iPad made by <span class="fill">[your name or company name]</span>
+      ("we" or "us"). This policy explains what information the game uses, who receives it, and the choices you
+      have. Drop Dash is a game for all ages and children may play it, so this policy also explains how we protect
+      children's privacy.</p>
+    <p>This policy covers the Drop Dash app. The web version of the game shows no ads, and your progress there stays
+      in your web browser.</p>
+
+    <h2 id="device">2. Information that stays on your device</h2>
+    <p>To save your game, Drop Dash stores these things on your device, and only there:</p>
+    <ul>
+      <li>your scores, best height, list of best runs, stats and medals;</li>
+      <li>your level, missions, chests, unlocked block styles and backgrounds, daily gift streak and Daily Tower
+        days;</li>
+      <li>your settings, such as sound, haptics and reminders;</li>
+      <li>your age group (see <a href="#age">section 3</a>).</li>
+    </ul>
+    <p>None of this is sent to us or anyone else, and we can't see it. <strong>Settings &gt; Reset</strong> in the
+      game clears your scores and progress, and deleting the app deletes all of it.</p>
+
+    <h2 id="age">3. The age question</h2>
+    <p>The first time you play, the game asks "What year were you born?" We ask so the game can follow children's
+      privacy laws and choose ads that suit the player's age.</p>
+    <p>The year is used once, to work out an age group: under 13, 13 to 17, or 18 and over. Only the age group is
+      saved, on your device. The year itself isn't saved or sent anywhere. The game tells Google's ad software which
+      age group to treat the player as (see <a href="#ads">section 4</a>), never the year.</p>
+    <p class="note"><strong>Parents:</strong> if the wrong year was chosen for your child, delete the app and
+      install it again. The game will ask the question again.</p>
+
+    <h2 id="ads">4. Ads</h2>
+    <p>Drop Dash is free because it shows ads from <strong>Google AdMob</strong>, a service of Google LLC. A banner
+      ad appears at the bottom of the screen while you play. You can also choose to watch a video ad for a reward,
+      for example to keep going after a miss or to double your XP. Every ad the game asks for is limited to content
+      rated for general audiences (G). Tapping an ad may open a web page or the App Store.</p>
+
+    <h3>What Google's ad software receives</h3>
+    <p>To show ads, count them and stop fraud, Google's software inside the app receives technical information from
+      your device, such as:</p>
+    <ul>
+      <li>the device model, the iOS and app versions, and the device's language and other settings;</li>
+      <li>the IP address, which gives an approximate location (such as a city or region, not an exact place);</li>
+      <li>an identifier for the app on your device;</li>
+      <li>which ads were shown or tapped, and performance and crash information;</li>
+      <li>the player's age group, as described in <a href="#age">section 3</a>.</li>
+    </ul>
+    <p>We don't receive or see any of this information.</p>
+
+    <h3>How ads work for each age group</h3>
+    <div class="ages">
+      <div class="age" style="--c: var(--green)">
+        <h3>Under 13</h3>
+        <ul>
+          <li>Google's child-directed treatment on every ad.</li>
+          <li>Never personalized, no remarketing: ads are chosen from what's in the app.</li>
+          <li>The device's advertising identifier is never sent.</li>
+          <li>Never asked for permission to track.</li>
+        </ul>
+      </div>
+      <div class="age" style="--c: var(--yellow)">
+        <h3>13 to 17</h3>
+        <ul>
+          <li>Google's teen treatment on every ad.</li>
+          <li>Never personalized, no remarketing.</li>
+          <li>Never asked for permission to track, so Google can't get the device's advertising identifier.</li>
+        </ul>
+      </div>
+      <div class="age" style="--c: var(--blue)">
+        <h3>18 and over</h3>
+        <ul>
+          <li>Where the law requires it, Google asks for your consent first.</li>
+          <li>Then iOS asks whether Drop Dash may track you.</li>
+          <li>Your choice decides whether ads can be personalized.</li>
+        </ul>
+      </div>
+    </div>
+    <p><strong>Adults:</strong> in some places, such as the European Economic Area, the UK and Switzerland, Google
+      first shows a form asking for your consent to use your information for ads. iOS then asks whether Drop Dash may
+      track your activity across other companies' apps and websites. If you allow it, Google may use your device's
+      advertising identifier to show ads that are more relevant to you and to measure how well ads work across apps
+      and websites. If you choose <strong>Ask App Not to Track</strong>, you'll still see ads, but they won't use the
+      advertising identifier.</p>
+    <p>You can change your choice at any time in <strong>iPhone Settings &gt; Privacy &amp; Security &gt;
+      Tracking</strong>. Where Google's consent form applies, you can also change your consent in the game's
+      <strong>Settings &gt; Privacy choices</strong>.</p>
+    <p>To learn how Google uses information from apps that show its ads, see
+      <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps
+      that use our services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2 id="children">5. Children's privacy</h2>
+    <p>We don't collect personal information from children: no names, email addresses, photos, voice recordings,
+      locations or contact details. The game has no chat or any other way for players to share information.</p>
+    <p>For players under 13, Google's ad software still receives the technical information listed in
+      <a href="#ads">section 4</a>, including an identifier for the app on the device (a "persistent identifier" under
+      the US Children's Online Privacy Protection Act, COPPA). It is used only to support the app's internal
+      operations:</p>
+    <ul>
+      <li>to show ads based on the app itself (contextual ads), not on the child;</li>
+      <li>to limit how often the same ad is shown;</li>
+      <li>to count ad views and taps for reporting and payment;</li>
+      <li>to prevent fraud and keep ads secure;</li>
+      <li>to find and fix technical problems.</li>
+    </ul>
+    <p>To make sure it isn't used to build a profile of a child or to contact them, every ad request for these
+      players is marked for Google's child-directed treatment. This turns off personalized ads and remarketing and
+      stops the advertising identifier from being sent. The game also never asks these players for permission to
+      track.</p>
+    <p><strong>Parents:</strong> because we never receive information about your child, there's nothing on our side
+      to review or delete. Your child's progress stays on the device, and deleting the app deletes it. You can stop
+      all ad data collection at any time by deleting the app. The game also works offline, and shows no ads without
+      an internet connection. If you have questions, or want help with information Google holds, please
+      <a href="#contact">contact us</a>.</p>
+
+    <h2 id="notifications">6. Notifications</h2>
+    <p>If you allow them, Drop Dash schedules reminders on your device, for example when your daily gift is ready,
+      at most one a day. They're created on the device, and nothing is sent to us. You can turn them off in the
+      game's <strong>Settings &gt; Reminders</strong> or in <strong>iPhone Settings &gt; Notifications &gt; Drop
+      Dash</strong>.</p>
+
+    <h2 id="apple">7. Information from Apple</h2>
+    <p>If you've chosen to share analytics with app developers in your iPhone settings, Apple may give us anonymous
+      statistics, such as crash reports and how many people use the app. They don't identify you. You can turn this
+      off in <strong>iPhone Settings &gt; Privacy &amp; Security &gt; Analytics &amp; Improvements</strong>.</p>
+
+    <h2 id="retention">8. How long information is kept</h2>
+    <ul>
+      <li><strong>By us:</strong> nothing. We don't collect or store information about players.</li>
+      <li><strong>On your device:</strong> until you reset your progress or delete the app. The age group stays
+        until the app is deleted.</li>
+      <li><strong>By Google:</strong> only as long as needed for the purposes in <a href="#ads">section 4</a>,
+        under Google's own policy: <a href="https://policies.google.com/technologies/retention">How Google retains
+        data</a>.</li>
+    </ul>
+
+    <h2 id="rights">9. Your rights and choices</h2>
+    <p>Depending on where you live, for example in the European Economic Area, the UK or some US states, you may
+      have the right to access, correct or delete your personal information, to object to how it's used, to
+      withdraw your consent, and to complain to a data protection authority.</p>
+    <p>We don't hold any personal information about you, so there's nothing for us to hand over or delete, but you
+      can always <a href="#contact">contact us</a> and we'll help. To change your consent for ads, use
+      <strong>Settings &gt; Privacy choices</strong> in the game (where offered). To stop tracking, use
+      <strong>iPhone Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. For information Google holds, the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a> explains how to make a request to
+      Google.</p>
+
+    <h2 id="changes">10. Changes to this policy</h2>
+    <p>If the game changes how it uses information, for example by adding another ad network, we'll update this
+      policy and the date at the top. We won't start collecting more information from children without first giving
+      the notice, and getting the parental consent, that the law requires.</p>
+
+    <h2 id="contact">11. Contact us</h2>
+    <p>If you have any questions about this policy or about your or your child's privacy, contact:</p>
+    <address>
+      <p><strong><span class="fill">[your name or company name]</span></strong></p>
+      <p>Email: <span class="fill">[email address]</span></p>
+      <p>Mail: <span class="fill">[mailing address]</span></p>
+      <p>Phone: <span class="fill">[phone number]</span></p>
+    </address>
+  </article>
+
+  <footer>© 2026 <span class="fill">[your name or company name]</span>. Drop Dash is not affiliated with Google or
+    Apple.</footer>
+</main>
+</body>
+</html>
